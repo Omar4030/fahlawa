@@ -1,0 +1,7 @@
+flutter_native_splash:
+  color: "#FF6B00"
+  # image: assets/images/splash_logo.png   # uncomment and add your logo PNG here
+  android_12:
+    color: "#FF6B00"
+    # image: assets/images/splash_logo.png
+  fullscreen: true
